@@ -122,7 +122,7 @@ window.TEXTS = {
   "logos.1": {
     0: "Trusted by 400+ teams across DACH",
     3: "Trusted by 400+ teams across DACH. They stopped answering.",
-    4: "MUST NOT SLEEP · MUST WAKE OTHERS",
+    4: "MUST NOT SLEEP · MUST WARN OTHERS",
   },
   "logos.2": "Kiezkraft",
   "logos.3": {
